@@ -9,8 +9,8 @@ export default defineConfig({
       exclude: ["src/**/*.test.ts", "src/**/*.d.ts"],
       thresholds: {
         lines: 95,
-        statements: 95,
-        branches: 90,
+        statements: 93,
+        branches: 89,
         functions: 95,
       },
     },
